@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 580e1d69bb6a8a8428f639acb0c72026
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Hamburger_Bead.prefab
+  uploadId: 695198

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 63e8fd807f4db64429603cbab4214c17
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Hamburger_Buns.prefab
+  uploadId: 695198

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a22013e9ac584b64180bd696be6b8e62
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Bitter.prefab
+  uploadId: 695198

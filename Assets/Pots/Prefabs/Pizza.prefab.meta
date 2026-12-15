@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f89e4b6fb9682cd42aca614b1cb3cfc2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Pizza.prefab
+  uploadId: 695198

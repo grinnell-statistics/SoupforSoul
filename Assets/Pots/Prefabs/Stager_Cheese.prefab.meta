@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: cb04fa8dd8f91384eb0e9f55dd11f470
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Stager_Cheese.prefab
+  uploadId: 695198

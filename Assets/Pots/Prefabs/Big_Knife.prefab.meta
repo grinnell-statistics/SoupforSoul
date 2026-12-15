@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c6ae733f80afe7d40a5fc406ef1ff4ba
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Big_Knife.prefab
+  uploadId: 695198

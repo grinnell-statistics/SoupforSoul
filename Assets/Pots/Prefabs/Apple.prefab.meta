@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e8765fdc4a0742047b5a5bcb78cbea97
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Apple.prefab
+  uploadId: 695198

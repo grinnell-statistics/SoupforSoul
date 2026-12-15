@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f71de443be5d3f14fa2110000443d8da
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Wine_Cup.prefab
+  uploadId: 695198

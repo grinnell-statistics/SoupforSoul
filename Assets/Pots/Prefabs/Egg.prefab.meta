@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6652d56b04197c849920fc224f7dd706
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Egg.prefab
+  uploadId: 695198

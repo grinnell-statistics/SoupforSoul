@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0727e325066e3724d9c712fd24acb178
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Big_Spatula.prefab
+  uploadId: 695198

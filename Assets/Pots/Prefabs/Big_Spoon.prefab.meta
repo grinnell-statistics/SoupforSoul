@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 055b288b720208543afc3eb88cfefab2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Big_Spoon.prefab
+  uploadId: 695198

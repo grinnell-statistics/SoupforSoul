@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a4be35781c7c8024f9ce075c7eb2eb87
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Lunch_Box.prefab
+  uploadId: 695198

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 68c6b4dd07d10ea4bbbb9945b2aaac3f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Meatball.prefab
+  uploadId: 695198

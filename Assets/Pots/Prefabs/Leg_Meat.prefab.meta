@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e65b64da5246d5c4b999019cf8be75d4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Leg_Meat.prefab
+  uploadId: 695198

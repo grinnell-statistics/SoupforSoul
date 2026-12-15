@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1e3d099e125f0b8439880c0808833cfa
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Coffee.prefab
+  uploadId: 695198
