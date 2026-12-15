@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c7217621eb0df3246b760c0ce3c31e9d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Materials/Colors.mat
+  uploadId: 695198

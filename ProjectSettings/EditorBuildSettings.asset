@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Pots/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/MainMenuScene.unity
+    guid: 33688abec03c49949933201b0aa7707b
+  - enabled: 1
+    path: Assets/Scenes/LoadingScene.unity
+    guid: 129efa1f264ea1a4e85c3f63839a431b
+  - enabled: 1
+    path: Assets/Scenes/CafeDemo_Design.unity
+    guid: 0157bceeb0546b04585dd2ce47d9d11b
+  - enabled: 1
+    path: Assets/Scenes/DailyPrepScene.unity
+    guid: b25374cd0407b5446a00c30747830847
+  - enabled: 1
+    path: Assets/Scenes/CafeSummary.unity
+    guid: a6de654a2d807a14c832dc2e3b3fc72c
+  - enabled: 1
+    path: Assets/Scenes/EndingScene.unity
+    guid: 1c41f5e3e7c16dd47ae5e8675539ce51
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0

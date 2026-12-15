@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0e7630f8fbf49c74290ed04fc67d1a4c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Mini_Spatula.prefab
+  uploadId: 695198

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7bf4d65019c3be046a44ab3a4b7be80a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Toast_Machine.prefab
+  uploadId: 695198

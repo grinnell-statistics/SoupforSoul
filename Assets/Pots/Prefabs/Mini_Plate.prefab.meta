@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a652f43c5759eb448b65826c73cb6af5
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Mini_Plate.prefab
+  uploadId: 695198

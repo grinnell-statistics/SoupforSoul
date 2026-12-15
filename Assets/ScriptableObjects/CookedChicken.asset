@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b60f01eff122693499ee040a050da878, type: 3}
+  m_Name: CookedChicken
+  m_EditorClassIdentifier: Assembly-CSharp::KitchenObjectSO
+  prefab: {fileID: 5518285698676740619, guid: 4a04da08860909548a24abb48c82ed9e, type: 3}
+  ingredientType: 7
+  sprite: {fileID: 5336855417275088078, guid: fcff7054883e526468dadeffaf25192b, type: 3}
+  objectName: CookedChicken
+  isProteinIngredient: 1

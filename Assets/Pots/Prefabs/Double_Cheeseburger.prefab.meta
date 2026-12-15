@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c010cdb035765cc4ab85e8e17f2148cd
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Double_Cheeseburger.prefab
+  uploadId: 695198

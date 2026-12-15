@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 77efbc504fd3f2f4795e18cea4b32b91
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - tomatoSoupRecipe: {fileID: 11400000, guid: 903211fa77293ee4c868c4584a142f17, type: 2}
+  - recipeListSO: {fileID: 11400000, guid: d3b7b209b6c33384698faaae7464f7a6, type: 2}
+  - infoText: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

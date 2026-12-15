@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f61bf866a7d0c00408b97a4e866da7a2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Fish.prefab
+  uploadId: 695198

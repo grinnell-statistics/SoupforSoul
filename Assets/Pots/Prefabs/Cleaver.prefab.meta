@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5afae2697cfad2043a63e6ae781a0613
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Cleaver.prefab
+  uploadId: 695198

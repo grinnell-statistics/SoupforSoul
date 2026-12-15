@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: dc751e107b97a45419687155c38d52e8
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Knife_Holder.prefab
+  uploadId: 695198

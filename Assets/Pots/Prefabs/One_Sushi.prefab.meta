@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e5531f0b461f1674a944a0109799b9a7
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/One_Sushi.prefab
+  uploadId: 695198

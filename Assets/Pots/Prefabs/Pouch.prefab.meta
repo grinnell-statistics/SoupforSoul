@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6d8e04b3f592e2c479469e101b1d9a64
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Pouch.prefab
+  uploadId: 695198

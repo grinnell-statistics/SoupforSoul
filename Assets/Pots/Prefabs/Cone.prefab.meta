@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: fc59f0df4939b084f9f8a173ad97f7fc
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Cone.prefab
+  uploadId: 695198

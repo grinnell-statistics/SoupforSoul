@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e31dd7962af09e343a783ee298992aab
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Salami.prefab
+  uploadId: 695198

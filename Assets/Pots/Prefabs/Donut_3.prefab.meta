@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: cf84b837e1aefb4448fde77d87e206e4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Donut_3.prefab
+  uploadId: 695198

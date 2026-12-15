@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a92a61e50f010444cadfef29b6056c0b, type: 3}
+  m_Name: ChickenSoup
+  m_EditorClassIdentifier: Assembly-CSharp::RecipeSO
+  kitchenObjectSOList:
+  - {fileID: 11400000, guid: 74ac5b3b02d075442ab9c94024dc77c0, type: 2}
+  - {fileID: 11400000, guid: 2301856a9fbe78f4bbfc89b79c4ff27d, type: 2}
+  - {fileID: 11400000, guid: c13afa8d9d1a3884c897501c056b9a68, type: 2}
+  - {fileID: 11400000, guid: 2c2adbbcaca551543bd6e79de28e5fe8, type: 2}
+  recipeName: Chicken Soup
+  soupType: 2
+  soupIcon: {fileID: 21300000, guid: fab5fb11348e8954296700f642c0948e, type: 3}

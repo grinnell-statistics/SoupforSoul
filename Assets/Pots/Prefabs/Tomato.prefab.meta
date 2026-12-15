@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6e642795d7c4ebf47a3c849ff5fd0962
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Tomato.prefab
+  uploadId: 695198

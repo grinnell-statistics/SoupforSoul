@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a92a61e50f010444cadfef29b6056c0b, type: 3}
+  m_Name: VeggieSoup
+  m_EditorClassIdentifier: Assembly-CSharp::RecipeSO
+  kitchenObjectSOList:
+  - {fileID: 11400000, guid: 2301856a9fbe78f4bbfc89b79c4ff27d, type: 2}
+  - {fileID: 11400000, guid: 2c2adbbcaca551543bd6e79de28e5fe8, type: 2}
+  - {fileID: 11400000, guid: 74ac5b3b02d075442ab9c94024dc77c0, type: 2}
+  recipeName: Veggie Soup
+  soupType: 3
+  soupIcon: {fileID: 21300000, guid: a235c5c3ea1eb1e4bac2a02538bd8cd9, type: 3}

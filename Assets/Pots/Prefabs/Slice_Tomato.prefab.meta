@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7e7db1f9db671b649a29f80842c4ecd7
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Slice_Tomato.prefab
+  uploadId: 695198

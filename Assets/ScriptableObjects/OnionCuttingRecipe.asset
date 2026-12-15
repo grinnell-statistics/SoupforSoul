@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed753ffcf89c0a54287fde09c760379d, type: 3}
+  m_Name: OnionCuttingRecipe
+  m_EditorClassIdentifier: Assembly-CSharp::CuttingRecipeSO
+  input: {fileID: 11400000, guid: b563814852914a541883b1efb52ee7ba, type: 2}
+  output: {fileID: 11400000, guid: 74ac5b3b02d075442ab9c94024dc77c0, type: 2}
+  cuttingProgressMax: 4

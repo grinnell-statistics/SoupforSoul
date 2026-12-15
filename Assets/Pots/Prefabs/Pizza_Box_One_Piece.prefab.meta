@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: dbce8574d39ebdc40bd0a290af1adcc2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Pizza_Box_One_Piece.prefab
+  uploadId: 695198

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 345d04219cd32ff41b32249d7a54f041
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268435
+  packageName: 3D Game Kit-Food Pack
+  packageVersion: 1.0
+  assetPath: Assets/FoodPack/Prefabs/Buttered_Bread.prefab
+  uploadId: 695198
