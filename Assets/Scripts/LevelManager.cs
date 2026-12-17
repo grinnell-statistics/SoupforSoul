@@ -59,14 +59,14 @@ public class LevelManager : MonoBehaviour
         LevelConfig level1 = new LevelConfig
         {
             dayNumber = 1,
-            timeLimit = 300f,
+            timeLimit = 150f,
 
             ingredientCounts = new Dictionary<IngredientType, int>
             {
-                { IngredientType.TOMATO, 2 },
-                { IngredientType.CARROT, 2 },
-                { IngredientType.ONION, 2 },
-                { IngredientType.CHICKEN, 2 },
+                { IngredientType.TOMATO, 5 },
+                { IngredientType.CARROT, 5 },
+                { IngredientType.ONION, 5 },
+                { IngredientType.CHICKEN, 5 },
                 { IngredientType.TOMATOSLICES, 0 },
                 { IngredientType.CARROTSLICES, 0 },
                 { IngredientType.ONIONSLICES, 0 },
@@ -120,7 +120,7 @@ public class LevelManager : MonoBehaviour
         LevelConfig level2 = new LevelConfig
         {
             dayNumber = 2,
-            timeLimit = 300f,
+            timeLimit = 240f,
 
             ingredientCountsBeg =
                 new Dictionary<IngredientType, int>(
@@ -175,7 +175,7 @@ public class LevelManager : MonoBehaviour
         LevelConfig level3 = new LevelConfig
         {
             dayNumber = 3,
-            timeLimit = 300f,
+            timeLimit = 240f,
 
             ingredientCountsBeg =
                 new Dictionary<IngredientType, int>(
